@@ -9,6 +9,15 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="https://puzzleflash.com/">
+
+    <!-- Performance: preconnect / dns-prefetch to third-party origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com">
+    <link rel="preconnect" href="https://stats.1back.link">
+    <link rel="preconnect" href="https://static.cloudflareinsights.com">
+    <link rel="dns-prefetch" href="https://beavercolourfuldelinquent.com">
     <meta name="author" content="PuzzleFlash">
     <meta name="rating" content="General">
     <meta name="distribution" content="global">
@@ -115,9 +124,8 @@
       gtag('config', 'G-JQR49JQS45');
     </script>
 
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2745753897424989"
-     crossorigin="anonymous"></script>
+    <!-- Google AdSense (deferred to body end) -->
+
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -237,23 +245,23 @@
                 <div class="card-body"><h3>Word Guess</h3><p>Sharpen your brain with words.</p></div>
             </div>
             <div class="card" data-title="block blast 2048 merge puzzle number" data-category="puzzle" onclick="window.location.href='/games/2048.html'">
-                <div class="thumb"><img src="/assets/images/2048.jpg" alt="2048"><span class="badge-genre">Puzzle</span></div>
+                <div class="thumb"><img src="/assets/images/2048.jpg" alt="2048" loading="lazy"><span class="badge-genre">Puzzle</span></div>
                 <div class="card-body"><h3>Block Blast 2048</h3><p>Smart math merge challenge.</p></div>
             </div>
             <div class="card" data-title="block puzzle logic tetris strategy" data-category="strategy" onclick="window.location.href='/games/block-puzzle.html'">
-                <div class="thumb"><img src="/assets/images/block-puzzle.jpg" alt="Block Puzzle"><span class="badge-genre">Strategy</span></div>
+                <div class="thumb"><img src="/assets/images/block-puzzle.jpg" alt="Block Puzzle" loading="lazy"><span class="badge-genre">Strategy</span></div>
                 <div class="card-body"><h3>Block Puzzle</h3><p>Strategic grid-filling fun.</p></div>
             </div>
             <div class="card" data-title="snake retro arcade classic" data-category="arcade" onclick="window.location.href='/games/snake.html'">
-                <div class="thumb"><img src="/assets/images/snake.jpg" alt="Snake Retro"><span class="badge-genre">Arcade</span></div>
+                <div class="thumb"><img src="/assets/images/snake.jpg" alt="Snake Retro" loading="lazy"><span class="badge-genre">Arcade</span></div>
                 <div class="card-body"><h3>Snake Retro</h3><p>Relive the Nokia classic.</p></div>
             </div>
             <div class="card" data-title="space shooter galaxy attack action" data-category="action" onclick="window.location.href='/games/space-shooter.html'">
-                <div class="thumb"><img src="/assets/images/space-shooter.jpg" alt="Space Shooter"><span class="badge-genre">Action</span></div>
+                <div class="thumb"><img src="/assets/images/space-shooter.jpg" alt="Space Shooter" loading="lazy"><span class="badge-genre">Action</span></div>
                 <div class="card-body"><h3>Space Shooter</h3><p>Classic galaxy defense game.</p></div>
             </div>
             <div class="card" data-title="farm idle evolution tycoon clicker" data-category="idle" onclick="window.location.href='/games/farm-idle.html'">
-                <div class="thumb"><img src="/assets/images/farm-idle.jpg" alt="Farm Idle"><span class="badge-genre">Idle</span></div>
+                <div class="thumb"><img src="/assets/images/farm-idle.jpg" alt="Farm Idle" loading="lazy"><span class="badge-genre">Idle</span></div>
                 <div class="card-body"><h3>Farm Idle</h3><p>Manage your harvest empire.</p></div>
             </div>
 
@@ -335,5 +343,8 @@
         noResults.style.display = count === 0 ? 'block' : 'none';
     }
 </script>
+
+<!-- Google AdSense: deferred to end of body so it never blocks first paint -->
+<script defer src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2745753897424989" crossorigin="anonymous"></script>
 </body>
 </html>
